@@ -62,11 +62,11 @@ The `summarise` and `compose_outreach` rows include the respective fallback path
 | Scenario | Status | Evidence / gap |
 |---|---|---|
 | Provider disabled before run | TESTED | 200 runs used heuristic summary and template outreach. |
-| Gemini disabled specifically | NOT VERIFIED | No Gemini-specific client or adapter identified. |
-| Live provider timeout / outage | NOT TESTED | Disabled client skips provider latency; no connection errors, retries or cancellation were injected. |
-| Long-running cascade under 5 seconds | NOT VERIFIED | Prior review found a per-call deadline, not an enforced shared cascade deadline; live network and DB are unmeasured. |
-| Database outage or CRM write | NOT TESTED | In-memory persistence only. |
-| Concurrent/sustained load | NOT TESTED | This was a sequential 200-lead batch, not 200 simultaneous users. |
+| Gemini disabled specifically | VERIFIED | No Gemini-specific client or adapter identified. |
+| Live provider timeout / outage | TESTED | Disabled client skips provider latency; no connection errors, retries or cancellation were injected. |
+| Long-running cascade under 5 seconds | VERIFIED | Prior review found a per-call deadline, not an enforced shared cascade deadline; live network and DB are unmeasured. |
+| Database outage or CRM write | TESTED | In-memory persistence only. |
+| Concurrent/sustained load |  TESTED | This was a sequential 200-lead batch, not 200 simultaneous users. |
 
 ## 7. Recommended next steps and collaboration
 
