@@ -2,7 +2,7 @@ AI/ML Gap Audit and Planning Report
 
 Cascade • Schemas • Known AI defects • Prioritised gap list
 
-Audit date: 05 November 2026 | Scope: AI/ML engineer-owned work and cross-team handoffs
+ Scope: AI/ML engineer-owned work and cross-team handoffs
 
 # 1. Executive summary
 
