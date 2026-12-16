@@ -1,6 +1,6 @@
 AI/ML Security Hardening: Prompt-Injection Test Report
 
-Lead fields, conversation notes and PDF scenarios • 05 November 2026
+Lead fields, conversation notes and PDF scenarios 
 
 # 1. Objective and scope
 
