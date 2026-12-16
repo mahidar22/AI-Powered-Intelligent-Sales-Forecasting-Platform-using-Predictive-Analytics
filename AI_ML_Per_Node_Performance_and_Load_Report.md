@@ -1,6 +1,6 @@
 AI/ML Performance and Load Testing Report
 
-Per-node timing table • 05 November 2026
+Per-node timing table 
 
 # 1. Objective and scope
 
